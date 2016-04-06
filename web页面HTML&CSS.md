@@ -9,7 +9,7 @@
 >
 解决：使用DOM 元素设置属性setAttribute来进行，即可生效！即：document.documentElement.setAttribute('style', 'font-size: 30px');
 
-2、重定向（301-302）页面是否产生浏览器历史记录？如果是，浏览器表现是否存在差异？
+3、重定向（301-302）页面是否产生浏览器历史记录？如果是，浏览器表现是否存在差异？
 >
 测试：准备两个页面A，B；A页面作用是跳转到B，B页面通过location.href重定向到其他页面，使用浏览器返回302状态。
 >
