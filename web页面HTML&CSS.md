@@ -16,3 +16,10 @@
 结果：通过测试使用location.href方式重定向一个页面，在IE8及以下会产生3个历史记录，一个为A，一个为B，一个为重定向页面。但在IE8+及主浏浏览器上却会会产生2条历史，一个为A，一个为重定向页面。效果与location.replace方法一样
 >
 解决：将location.href替换成location.replace方法，这样可以保证所有浏览器对于重定向的页面历史处理保持一致
+
+### 4、cookie 带 httponly属性
+> Cookie的 **HttpOnly** 属性，指示浏览器 **不要在除 HTTP（和 HTTPS)请求之外** 暴露Cookie。一个有HttpOnly属性的Cookie，不能通过非HTTP方式来访问，例如通过调用JavaScript(例如，引用 document.cookie），**因此，不可能通过跨域脚本（一种非常普通的攻击技术）来偷走这种Cookie**。尤其是Facebook 和 Google 正在广泛地使用HttpOnly属性。
+
+### 5、fastclick 插件，导致label内嵌元素点击后，无法触发label事件。
+> 这是因为fastclick对input相关的元素进行了封装处理，导致事件冒泡失效，解决方法可以通过新的CSS属性：**pointer-events** 来解决；具体：label中添加pointer-events样式。
+`label > * { pointer-events: none; }`
