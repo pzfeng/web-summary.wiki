@@ -22,4 +22,5 @@
 
 ### 5、fastclick 插件，导致label内嵌元素点击后，无法触发label事件。
 > 这是因为fastclick对input相关的元素进行了封装处理，导致事件冒泡失效，解决方法可以通过新的CSS属性：**pointer-events** 来解决；具体：label中添加pointer-events样式。
+
 `label > * { pointer-events: none; }`
