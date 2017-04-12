@@ -24,4 +24,4 @@
 > 这是因为fastclick对input相关的元素进行了封装处理，导致事件冒泡失效，解决方法可以通过新的CSS属性：[pointer-events] 来解决；具体：label中添加pointer-events样式。
 
 `label > * { pointer-events: none; }`
-[pointer-events]: http://www.zhangxinxu.com/wordpress/2014/01/pointer-events-none-avoiding-unnecessary-paints/
+[pointer-events](http://www.zhangxinxu.com/wordpress/2014/01/pointer-events-none-avoiding-unnecessary-paints/)
